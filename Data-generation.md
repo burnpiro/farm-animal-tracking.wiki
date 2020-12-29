@@ -1,6 +1,10 @@
 ## Generate training data
 
+```
+$ python generate_frames.py
 
+$ python generate_records.py
+```
 
 ## Generate tracking evaluation data
 
