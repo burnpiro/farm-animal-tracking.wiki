@@ -23,7 +23,7 @@ Contains tracking data per frame, structure:
     "frame_id": List<x:float,y:float,id:int>
 }
 ```
-@x and @y are floats describing the proportional position of the center point of the animal (ranges from 0 to 1).
+@x and @y are floats describing the proportional position of the center point of the animal (ranges from 0 to 1). <br/>
 @id is an integer identifier for an animal
 
 #### pigs_tracking.json
@@ -34,5 +34,5 @@ Contains tracking data per animal, structure:
     "animal_id": List<x:float, y:float, frame_id:int>
 }
 ```
-@x and @y are floats describing the proportional position of the center point of the animal (ranges from 0 to 1).
+@x and @y are floats describing the proportional position of the center point of the animal (ranges from 0 to 1). <br/>
 @frame_id is a frame id (incremental)
