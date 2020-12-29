@@ -14,7 +14,7 @@ This is going to create two files for each video from `./PigTrackingDataset2020`
 #### frames_tracking.json
 
 Contains tracking data per frame, structure:
-```json
+```
 {
     "frame_id": List<x:float,y:float,id:int>
 }
@@ -25,7 +25,7 @@ Contains tracking data per frame, structure:
 #### pigs_tracking.json
 
 Contains tracking data per animal, structure:
-```json
+```
 {
     "animal_id": List<x:float, y:float, frame_id:int>
 }
