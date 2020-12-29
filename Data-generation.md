@@ -1,8 +1,8 @@
 ## Generate training data
 
 ```
+$ cd model
 $ python generate_frames.py
-
 $ python generate_records.py
 ```
 
