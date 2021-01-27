@@ -1,7 +1,7 @@
 ## Generate training data
 
 ```
-$ cd model
+$ cd model/detection_model
 $ python generate_frames.py
 $ python generate_records.py
 ```
